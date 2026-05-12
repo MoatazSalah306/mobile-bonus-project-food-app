@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "856268079689",
+    "project_id": "mobile-bonus-project",
+    "storage_bucket": "mobile-bonus-project.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:856268079689:android:ae15e851d35036a5d73598",
+        "android_client_info": {
+          "package_name": "com.example.mobile_bonus_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC78_NNO9n6UXqaNrDJh2_Kt0pYnxh4pDI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
